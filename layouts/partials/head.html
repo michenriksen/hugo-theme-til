@@ -1,5 +1,6 @@
 {{- $description := or .Description .Summary site.Params.description | plainify | htmlUnescape | chomp -}}
-{{- $author := or .Params.author site.Author -}}
+{{- $author := or .Params.author site.Params.author -}}
+{{- if reflect.IsMap $author }}{{ $author = $author.name }}{{ end -}}
 <meta charset="utf-8" />
 <meta name="language" content="{{ site.Language.LanguageName | default "en" }}" />
 <meta name="viewport" content="width=device-width" />

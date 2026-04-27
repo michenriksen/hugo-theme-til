@@ -15,7 +15,7 @@
           class="block cursor-pointer transition-colors hover:text-sky-400"
           target="#{{ $id }} code"
         >
-          {{ partial "svg/clipboard.html" }}
+          {{ partial "svg/clipboard.html" (dict) }}
         </clipboard-copy>
       </div>
       <div>
@@ -25,7 +25,7 @@
           aria-label="Link to this code block"
           title="Link to this code block"
         >
-          {{ partial "svg/Link.html" }}
+          {{ partial "svg/Link.html" (dict) }}
         </a>
       </div>
     </div>

@@ -23,7 +23,7 @@
         <div
           class="mt-2 flex items-center space-x-2 fill-slate-400 hover:fill-slate-600 motion-safe:transition-colors"
         >
-          <div class="flex-none cursor-help">{{ partial "svg/cc.html" }}</div>
+          <div class="flex-none cursor-help">{{ partial "svg/cc.html" (dict) }}</div>
           {{- range .elements -}}
             <div class="flex-none cursor-help">{{ partial ( printf "svg/cc-%s.html" . ) }}</div>
           {{- end }}
